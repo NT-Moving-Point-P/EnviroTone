@@ -24,6 +24,10 @@
 | ambient/ressha.m4a | 列車 | Jidanni（Wikimedia Commons「Taiwan railways EP727 train cars sounds.ogg」） | CC0 | 一部を切り出し、つなぎ目の無いループにし、音量を調整（scripts/build-ambient.mjs） |
 | ambient/sunaarashi.m4a | 砂嵐 | このアプリで合成（ホワイトノイズ） | — | scripts/gen-noise.mjs で作った。録音素材は使っていない |
 | ambient/yawaraka.m4a | やわらかい砂嵐 | このアプリで合成（ピンクノイズの高い音を和らげ、ゆっくり強弱を付けた） | — | scripts/gen-noise.mjs で作った。録音素材は使っていない |
+| ambient/keiryu.m4a | 渓流 | jackthemurray（Wikimedia Commons「433589 jackthemurray stream-river-water-up-close.wav」） | CC0 | 一部を切り出し、つなぎ目の無いループにし、音量を調整（scripts/build-ambient.mjs） |
+| ambient/shinrin.m4a | 森林 | Evillan（Wikimedia Commons「Waidachswald Oberschefflenz Abend 20250616 2005.ogg」） | CC0 | 一部を切り出し、つなぎ目の無いループにし、音量を調整（scripts/build-ambient.mjs） |
+| ambient/danro.m4a | 暖炉 | ezwa（Wikimedia Commons「Dry grass burning in open fireplace.ogg」） | パブリックドメイン | 一部を切り出し、つなぎ目の無いループにし、音量を調整（scripts/build-ambient.mjs） |
+| ambient/uchusen.m4a | 宇宙船 | このアプリで合成（機関の低いうなりと、こもった空調の風） | — | scripts/gen-noise.mjs で作った。録音素材は使っていない |
 
 効果音の8個（*.wav）は、本物の音源を用意するまでの仮の合成音。差し替えたら、その行の出典とライセンスを書き直す。
 
@@ -41,5 +45,8 @@ Wikimedia Commons の録音を加工して使っている。CC BY-SA 4.0 の素�
 - 虫の声：https://commons.wikimedia.org/wiki/File:Crickets_choir.ogg （CC BY-SA 4.0）
 - 喫茶店：https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg （CC0 https://creativecommons.org/publicdomain/zero/1.0/ ）
 - 列車：https://commons.wikimedia.org/wiki/File:Taiwan_railways_EP727_train_cars_sounds.ogg （CC0）
+- 渓流：https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav （CC0）
+- 森林：https://commons.wikimedia.org/wiki/File:Waidachswald_Oberschefflenz_Abend_20250616_2005.ogg （CC0）
+- 暖炉：https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg （パブリックドメイン）
 
 素材そのものは大きいのでリポジトリに入れない。作り直すときは上のページから取ってきて、node scripts/build-ambient.mjs <素材のフォルダ> <ffmpeg> を流す。
